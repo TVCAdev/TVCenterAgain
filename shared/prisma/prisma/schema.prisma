@@ -1,0 +1,45 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// schema.prisma
+
+model RoomMaster {
+  id         Int         @id @default(autoincrement()) // 自動インクリメントされる通し番号
+  roomName   String      @unique // 部屋名
+  RoomInOuts RoomInOut[] // 関連する入退室データ
+}
+
+model RoomInOut {
+  id           Int        @id @default(autoincrement()) // 通番（プライマリキー）
+  date         DateTime // 日付
+  roomMasterId Int // RoomMasterの通し番号
+  flagInOut    Int // IN=0、OUT=1 のフラグ
+  room         RoomMaster @relation(fields: [roomMasterId], references: [id])
+
+  @@index([roomMasterId]) // RoomMasterの通し番号にインデックスを追加
+}
+
+model LocationToken {
+  id       Int      @id @default(autoincrement()) // 自動インクリメントされる通し番号
+  date     DateTime // 日付
+  locToken String   @unique // トークン
+}
+
+model LocationHistory {
+  id        Int      @id @default(autoincrement()) // 通番（プライマリキー）
+  date      DateTime // 日付
+  latitude  String
+  longitude String
+}

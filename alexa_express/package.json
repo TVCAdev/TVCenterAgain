@@ -1,0 +1,24 @@
+{
+  "name": "alexa_express",
+  "version": "1.0.0",
+  "description": "",
+  "main": "alexa_express.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ask-sdk-core": "^2.14.0",
+    "ask-sdk-express-adapter": "^2.14.0",
+    "ask-sdk-model": "^1.86.0",
+    "express": "^4.21.1",
+    "shared-prisma": "link:../shared/prisma"
+  },
+  "devDependencies": {
+    "@types/express": "~5.0.0",
+    "prisma": "^5.21.1",
+    "typescript": "^5.6.3"
+  }
+}

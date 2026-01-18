@@ -1,0 +1,20 @@
+services:
+  alexa_express:
+    build:
+      context: .
+      dockerfile: ./alexa_express/Dockerfile
+    container_name: alexa_express
+    restart: unless-stopped
+    ports:
+      # ホストのポート:コンテナのポート
+      - "${ALEXA_EXPRESS_PORT}:${ALEXA_EXPRESS_PORT}"
+    env_file:
+      - .env
+    networks:
+      - tvcenter_network
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+networks:
+  tvcenter_network:
+    driver: bridge

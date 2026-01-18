@@ -1,0 +1,8 @@
+# Dockerイメージに含めないファイルやディレクトリを指定します
+
+.git
+.vscode
+**/node_modules
+.pnpm-store
+*.log
+**/prisma/migrations/

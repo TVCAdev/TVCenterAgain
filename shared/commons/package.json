@@ -1,0 +1,21 @@
+{
+  "name": "shared-commons",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "commons.js",
+  "types": "commons.d.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/express": "^5.0.0",
+    "google-auth-library": "^9.15.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

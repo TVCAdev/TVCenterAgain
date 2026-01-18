@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", /* Set the JavaScript language version for emitted JavaScript and include compatible library declarations. */
+    "module": "NodeNext", /* Specify what module code is generated. */
+    "moduleResolution": "NodeNext",
+    "strict": true, /* Enable all strict type-checking options. */
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true,
+    "declaration": true /* Generate .d.ts files from TypeScript and JavaScript files in your project. */
+  }
+}

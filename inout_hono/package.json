@@ -1,0 +1,19 @@
+{
+  "name": "inout_hono",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/inout_hono.ts"
+  },
+  "dependencies": {
+    "google-auth-library": "^9.15.0",
+    "shared-commons": "link:../shared/commons",
+    "shared-hono": "link:../shared/hono",
+    "shared-prisma": "link:../shared/prisma",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.17",
+    "tsx": "^4.7.1",
+    "typescript": "^5.6.3"
+  }
+}
