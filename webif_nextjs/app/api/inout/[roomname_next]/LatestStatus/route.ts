@@ -6,7 +6,7 @@ import { hc } from 'shared-hono'
 
 export async function GET(
     request: NextRequest,
-    { params }: { params: { roomname_next: string } },
+    { params }: { params: Promise<{ roomname_next: string }> },
 ) {
     // セッションを取得
     const session = await auth();
